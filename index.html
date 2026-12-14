@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mural de sugestões • Purê</title>
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <header><strong>✳ purê</strong> <span>Mural público</span></header>
+  <main>
+    <h1>Mural de sugestões<span>.</span></h1>
+    <div class="grid">
+      <form>
+        <h2>Nova sugestão</h2>
+        <label>Título<input required maxlength="80" name="titulo" placeholder="Ex. Feira de trocas"></label>
+        <label>Descrição<textarea required maxlength="500" name="descricao" rows="5" placeholder="Como sua ideia funcionaria?"></textarea></label>
+        <small>Qualquer pessoa pode ler. Evite dados pessoais.</small>
+        <button disabled>Publicar sugestão ↗</button>
+        <output aria-live="polite"></output>
+      </form>
+      <section>
+        <h2>Últimas ideias</h2>
+        <p role="status">Carregando sugestões…</p>
+        <div id="lista"></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
